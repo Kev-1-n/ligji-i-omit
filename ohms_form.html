@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <title>Llogarit Ligjin e Ohmit</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7f7f7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container {
+            background: white;
+            padding: 25px 35px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            width: 350px;
+        }
+        input, button {
+            width: 100%;
+            padding: 8px;
+            margin-top: 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 15px;
+        }
+        button {
+            background-color: #0078d7;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #005fa3;
+        }
+        h2 {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Llogarit Ligjin e Ohmit</h2>
+    <form action="ohms_calc.php" method="post">
+        <label>Voltazhi (V):</label>
+        <input type="number" step="any" name="voltazhi" placeholder="P.sh. 10">
+
+        <label>Rryma (I):</label>
+        <input type="number" step="any" name="rryma" placeholder="P.sh. 2">
+
+        <label>Rezistenca (R):</label>
+        <input type="number" step="any" name="rezistenca" placeholder="P.sh. 5">
+
+        <button type="submit">Llogarit</button>
+    </form>
+</div>
+</body>
+</html>
